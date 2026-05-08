@@ -1,0 +1,12 @@
+2026-05-08 19:31:21,695 - INFO - Request -> Symbol:BTCUSDT, Side:BUY, Type:MARKET, Quantity:0.001, Price:None
+2026-05-08 19:31:22,026 - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-08 19:35:04,422 - INFO - Request -> Symbol:BTCUSDT, Side:BUY, Type:MARKET, Quantity:0.001, Price:None
+2026-05-08 19:35:04,726 - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-08 19:46:20,563 - INFO - Request -> Symbol:BTCUSDT, Side:BUY, Type:MARKET, Quantity:0.001, Price:None
+2026-05-08 19:46:21,101 - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-08 19:49:17,443 - INFO - Request -> Symbol:BTCUSDT, Side:BUY, Type:MARKET, Quantity:0.001, Price:None
+2026-05-08 19:49:17,747 - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-08 19:49:30,959 - INFO - Request -> Symbol:BTCUSDT, Side:SELL, Type:LIMIT, Quantity:0.001, Price:120000.0
+2026-05-08 19:49:31,162 - ERROR - Binance API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-08 19:58:43,528 - INFO - Request -> Symbol:BTCUSDT, Side:BUY, Type:MARKET, Quantity:0.001, Price:None
+2026-05-08 19:58:43,833 - INFO - Response -> {'orderId': 13120895956, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJb422bca0356a292b7e5f8c', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778250524856}
